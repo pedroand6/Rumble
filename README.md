@@ -20,8 +20,8 @@ The core premise of the game is to survive endless hordes of monsters while prot
 - [ ] Enemy Variety: Different types of enemies with unique behaviors/stats
 - [ ] Protect the Village: Core objective mechanics (village health, attack logic)
 - [ ] Combat System: Player attacks, hitboxes, and damage numbers
-- [ ] Upgrade System: Leveling up and selecting randomized power-ups (Vampire Survivors style)
-- [ ] Loot drops (XP gems, health items)
+- [ ] Upgrade System: Leveling up and selecting randomized power-ups
+- [ ] Loot drops
 - [x] Basic player sprite and animations
 - [x] Basic map/tile rendering
 - [ ] UI/HUD (Health bars, XP bar, Level up screen)
